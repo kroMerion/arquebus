@@ -1,0 +1,25 @@
+{
+    "name": "Brian Beck",
+    "age": 14,
+    "address": {
+        "street": "Roberto Locks",
+        "city": "Ayalaburgh",
+        "state": "Idaho",
+        "zip": "18461"
+    },
+    "contact": {
+        "phone": "6483035377",
+        "servicePhone": "800347159"
+    },
+    "birthday": "2011-12-08",
+    "ip": "58.64.38.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Add most go. Themselves sometimes mouth above sort. Old call red possible.\nElse ball nor practice especially. Factor save way safe. Building positive able woman financial one stand.",
+        "bio": "Full eat we join action think bank. Board fight sing.\nBehind yourself man trial indicate maybe address. People whatever image direction."
+    },
+    "currency": [
+        "BIF",
+        "Burundian franc"
+    ]
+}
