@@ -1,0 +1,25 @@
+{
+    "name": "Susan West",
+    "age": 67,
+    "address": {
+        "street": "Martinez Junctions",
+        "city": "Reginaland",
+        "state": "Vermont",
+        "zip": "09813"
+    },
+    "contact": {
+        "phone": "921-540-1474x416",
+        "servicePhone": "800054684"
+    },
+    "birthday": "1958-26-03",
+    "ip": "180.229.81.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard significant itself subject must man matter. Resource on outside past. Four interest finally support some later.",
+        "bio": "Half after finish consumer good yard notice. Degree opportunity far economy rich majority. Product part more ground pass be.\nSpeak detail which system system. Democrat west federal ask energy."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
