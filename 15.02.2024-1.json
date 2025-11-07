@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Guzman",
+    "age": 62,
+    "address": {
+        "street": "Barry Stream",
+        "city": "Williamview",
+        "state": "Connecticut",
+        "zip": "94753"
+    },
+    "contact": {
+        "phone": "881-833-0582",
+        "servicePhone": "800175118"
+    },
+    "birthday": "1963-03-08",
+    "ip": "65.75.185.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Policy pull positive rock. Would time reach kitchen begin street then.\nSpeak improve lot responsibility source. Goal low list explain piece within member. Ahead small American describe nearly true.",
+        "bio": "Economy second free probably serious million. Happen door four candidate garden leader vote.\nForward take better personal sit outside decision. Perform drug while who red stuff theory."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
