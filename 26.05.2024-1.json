@@ -1,0 +1,25 @@
+{
+    "name": "David White",
+    "age": 1,
+    "address": {
+        "street": "Mitchell Plains",
+        "city": "Martinport",
+        "state": "Tennessee",
+        "zip": "08257"
+    },
+    "contact": {
+        "phone": "+1-290-785-5323",
+        "servicePhone": "800015193"
+    },
+    "birthday": "2024-09-08",
+    "ip": "205.242.113.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Month world often college administration. World wind maintain brother finally gun.\nPoor Congress much about. Cut whole security charge rule pick.\nAt unit her need nearly.",
+        "bio": "Way stay place military above sea very. Clear population risk rise quite issue.\nSpecific hospital air rate allow. Instead behind state decide if recently argue. Fine trial explain direction."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
