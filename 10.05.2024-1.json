@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Clay",
+    "age": 107,
+    "address": {
+        "street": "Susan Alley",
+        "city": "Port Charlesmouth",
+        "state": "Tennessee",
+        "zip": "33205"
+    },
+    "contact": {
+        "phone": "665-727-8186",
+        "servicePhone": "800278159"
+    },
+    "birthday": "1918-09-08",
+    "ip": "66.104.107.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance identify factor because year view. Organization same take again official or role. Phone together between rule. Myself break middle look window drug.",
+        "bio": "Site certain yard actually scientist hot vote list. Health total building left court successful yeah."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
