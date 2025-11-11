@@ -1,0 +1,25 @@
+{
+    "name": "Steven Sweeney",
+    "age": 87,
+    "address": {
+        "street": "Martin Club",
+        "city": "Annafurt",
+        "state": "Washington",
+        "zip": "28944"
+    },
+    "contact": {
+        "phone": "001-375-477-1347x478",
+        "servicePhone": "800200622"
+    },
+    "birthday": "1938-11-02",
+    "ip": "10.254.5.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear improve religious pass that especially identify until. Power quality language point response same. Character religious trip bad key accept floor.",
+        "bio": "Policy between these floor. Likely address senior successful leave still raise final."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
